@@ -122,4 +122,8 @@ tuf winter arc
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/devanshbaghel18/TUF.Winter_arc/tree/master/0560-subarray-sum-equals-k) |
+## Backtracking
+|  |
+| ------- |
+| [0077-combinations](https://github.com/devanshbaghel18/TUF.Winter_arc/tree/master/0077-combinations) |
 <!---LeetCode Topics End-->
